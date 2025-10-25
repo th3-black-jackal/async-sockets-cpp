@@ -39,3 +39,5 @@ examples/udp-server
 .idea
 cmake-build-debug
 **/.DS_Store
+
+fuzzing/venv
